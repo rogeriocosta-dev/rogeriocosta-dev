@@ -1,4 +1,4 @@
-# Olá, eu sou [ROGÉRIO COSTA] 👋
+# Olá, eu sou ROGÉRIO COSTA 👋
 ### Técnico de Suporte | Manutenção de Hardware, Sistemas & Atendimento Técnico
 
 Ajudo usuários finais, pequenas empresas e operações a manterem computadores, sistemas e dispositivos funcionando com estabilidade, segurança e agilidade. Atuo no diagnóstico de falhas, manutenção preventiva e corretiva, otimização de ambientes e suporte técnico direto ao usuário.
